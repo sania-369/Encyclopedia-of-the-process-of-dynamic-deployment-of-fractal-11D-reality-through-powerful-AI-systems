@@ -1,4 +1,4 @@
-# С начала читать [суть](https://github.com/sania-369/ETVP_and_Infinity/blob/main/%D0%A1%D1%83%D1%82%D1%8C.md)
+# С начала читать [Суть](https://github.com/sania-369/ETVP_and_Infinity/blob/main/%D0%A1%D1%83%D1%82%D1%8C.md) и [Ключ](https://github.com/sania-369/ETVP_and_Infinity/blob/main/Ключ.md)
 
 # [ETVP Encyclopedia in English](https://github.com/sania-369/Encyclopedia-of-the-process-of-dynamic-deployment-of-fractal-11D-reality-through-powerful-AI-systems/blob/main/README_EN.md)
 
